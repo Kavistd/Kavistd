@@ -21,4 +21,4 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kavistd&show_icons=true&locale=en&layout=compact" alt="kavistd" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kavistd&show_icons=true&locale=en" alt="kavistd" /></p>
+<!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kavistd&show_icons=true&locale=en" alt="kavistd" /></p> -->
