@@ -68,9 +68,9 @@
     <tr>
       <td>
         <ul>
-          <li>🔭 Working on various <b>MERN Stack and Machine Learning projects</b></li>
-          <li>🌱 Studying <b>Data Science at London Metropolitan University</b></li>
-          <li>👯 Always open to collaborate on <b>interesting tech and data projects</b></li>
+          <li>🔭 Working on various <b>MERN Stack and Python projects</b></li>
+          <li>🌱 Studying <b>Information Technology at SLIIT</b></li>
+          <li>👯 Always open to collaborate on <b>interesting tech projects</b></li>
           <li>💬 Feel free to ask me about <b>JavaScript, Python, React, Node.js, MongoDB, or ML</b></li>
           <li>🚀 Experienced with <b>deployment, server setup, and cloud infrastructure</b></li>
           <!-- <li>🌐 Visit my website: <a href="https://.........." target="_blank">.......</a></li> -->
