@@ -136,44 +136,47 @@
   <table>
     <tr>
       <td>
-        <h4>🖥️ Development</h4>
+        <h4>🖥️ Software Development</h4>
         <ul>
-          <li>Full-stack web applications with the MERN ecosystem</li>
-          <li>Interactive dashboards and user interfaces</li>
-          <li>REST APIs and backend development</li>
-          <li>Responsive and intuitive user interfaces</li>
+          <li>Full-stack web development using MERN stack</li>
+          <li>Building RESTful APIs and backend services</li>
+          <li>CRUD-based applications with authentication</li>
+          <li>Responsive UI development using modern frameworks</li>
         </ul>
       </td>
       <td>
-        <h4>🧠 AI & Data Science</h4>
+        <h4>📱 Mobile Application Development</h4>
         <ul>
-          <li>Machine learning models for real-world problems</li>
-          <li>Data preprocessing and feature engineering</li>
+          <li>Android app development using Kotlin</li>
+          <li>UI design with XML layouts</li>
+          <li>Offline data storage using SQLite</li>
+          <li>Mobile app testing and debugging</li>
         </ul>
       </td>
     </tr>
     <tr>
       <td>
-        <h4>🚀 Deployment</h4>
+        <h4>📊 Data Science & Analytics</h4>
         <ul>
-          <li>Cloud infrastructure setup (DigitalOcean, VPS)</li>
-          <li>Server configuration with Nginx and PM2</li>
-          <li>Continuous integration solutions</li>
-          <li>SSL implementation and security best practices</li>
+          <li>Data preprocessing and feature engineering</li>
+          <li>Exploratory data analysis using Pandas</li>
+          <li>Data visualization with Power BI and Python</li>
+          <li>Basic machine learning concepts and models</li>
         </ul>
       </td>
       <td>
-        <h4>🤝 Collaboration</h4>
+        <h4>🤝 Collaboration & Professional Skills</h4>
         <ul>
-          <li>Effective communication and documentation</li>
-          <li>Version control with Git and GitHub</li>
-          <li>Agile development methodologies</li>
-          <li>Remote collaboration tools and practices</li>
+          <li>Team-based development and academic projects</li>
+          <li>Version control using Git and GitHub</li>
+          <li>Agile and task-based development practices</li>
+          <li>Clear communication and documentation</li>
         </ul>
       </td>
     </tr>
   </table>
 </div>
+
 
 <br />
 
